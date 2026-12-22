@@ -1,0 +1,11 @@
+﻿  main.c
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\TestCursage_0_0_0_1\TestCursage_0_0_0_1\main.c(194,68): warning C4473: "scanf_s": передано недостаточно аргументов для строки формата
+      C:\Users\Артем\Desktop\Учеба\Программирование\Apps\TestCursage_0_0_0_1\TestCursage_0_0_0_1\main.c(194,68):
+      заполнители и их параметры ожидают переменное число аргументов в количестве 2, но было предоставлено 1
+      C:\Users\Артем\Desktop\Учеба\Программирование\Apps\TestCursage_0_0_0_1\TestCursage_0_0_0_1\main.c(194,68):
+      отсутствующий вариативный аргумент "2" требуется для строки форматирования "%31s"
+      C:\Users\Артем\Desktop\Учеба\Программирование\Apps\TestCursage_0_0_0_1\TestCursage_0_0_0_1\main.c(194,68):
+      этот аргумент используется в качестве размера буфера
+  
+C:\Users\Артем\Desktop\Учеба\Программирование\Apps\TestCursage_0_0_0_1\TestCursage_0_0_0_1\main.c(202,11): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+  TestCursage_0_0_0_1.vcxproj -> C:\Users\Артем\Desktop\Учеба\Программирование\Apps\TestCursage_0_0_0_1\x64\Debug\TestCursage_0_0_0_1.exe
